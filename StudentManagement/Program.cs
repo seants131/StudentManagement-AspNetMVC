@@ -21,6 +21,11 @@ app.UseAuthorization();
 
 app.MapStaticAssets();
 
+app.MapGet("/", async context =>
+{
+    context.Response.Redirect("/Student");
+    await Task.CompletedTask;
+});
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Students}/{action=Index}/{id?}")

@@ -60,7 +60,7 @@
               "RelativeDocumentMoniker": "StudentManagement\\Program.cs",
               "ToolTip": "E:\\StudentManagement\\StudentManagement\\Program.cs",
               "RelativeToolTip": "StudentManagement\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-31T17:03:45.328Z",
               "EditorCaption": ""
@@ -75,8 +75,7 @@
               "RelativeToolTip": "StudentManagement\\Views\\Student\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-31T16:59:14.429Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:59:14.429Z"
             },
             {
               "$type": "Document",
@@ -88,8 +87,7 @@
               "RelativeToolTip": "StudentManagement\\Models\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T16:57:03.851Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:57:03.851Z"
             },
             {
               "$type": "Document",
@@ -101,8 +99,7 @@
               "RelativeToolTip": "StudentManagement\\Models\\Subject.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T16:56:57.173Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:56:57.173Z"
             },
             {
               "$type": "Document",
@@ -114,8 +111,7 @@
               "RelativeToolTip": "StudentManagement\\Views\\Student\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-31T16:55:52.236Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:55:52.236Z"
             },
             {
               "$type": "Document",
@@ -127,8 +123,7 @@
               "RelativeToolTip": "StudentManagement\\Views\\Student\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-31T16:55:36.245Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:55:36.245Z"
             },
             {
               "$type": "Document",
@@ -140,8 +135,7 @@
               "RelativeToolTip": "StudentManagement\\Views\\Student\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-31T16:55:06.234Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:55:06.234Z"
             },
             {
               "$type": "Document",
@@ -153,8 +147,7 @@
               "RelativeToolTip": "StudentManagement\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T16:30:47.858Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:30:47.858Z"
             },
             {
               "$type": "Document",
@@ -164,7 +157,7 @@
               "RelativeDocumentMoniker": "StudentManagement\\Controllers\\StudentController.cs",
               "ToolTip": "E:\\StudentManagement\\StudentManagement\\Controllers\\StudentController.cs",
               "RelativeToolTip": "StudentManagement\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-31T16:08:16.532Z",
               "EditorCaption": ""
